@@ -11,7 +11,7 @@ By the end of this day, you will:
 
 ## Prerequisites
 
-- [ ] Terraform installed (`terraform version`)
+- [done] Terraform installed (`terraform version`)
 - [ ] AWS CLI configured (`aws sts get-caller-identity`)
 - [ ] AWS account with appropriate permissions (S3 access)
 - [ ] Git repository forked and cloned locally
@@ -149,3 +149,4 @@ Tomorrow (Day 2), you'll learn about:
 **Remember**: Destroy your resources when done! `terraform destroy`
 
 **Good luck!** 🚀
+
