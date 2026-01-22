@@ -1,0 +1,10 @@
+# Local variable definitions
+terraform.tfvars
+*.tfvars.json
+
+# Local state files
+*.tfstate
+*.tfstate.*
+
+# Provider plugins
+.terraform/
